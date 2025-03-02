@@ -45,7 +45,7 @@ In this Wiki, you’ll find all the necessary documentation to set up, use, and 
 
 🍽️ TheMealDB API - Food data source
 
-# ## 📜 Contribution Guide
+## 📜 Contribution Guide
 
 💡 Have an idea for improvement? Feel free to submit a Pull Request or open an Issue!
 
