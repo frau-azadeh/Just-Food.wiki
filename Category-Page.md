@@ -1,5 +1,8 @@
 # 🥩 Beef Category Page - Just-Food
-Welcome to the Beef Category Page of Just-Food! 🍖 This page showcases delicious beef-based meals dynamically fetched from an API.
+
+Welcome to the Beef Category Page of Just-Food!
+
+🍖 This page showcases delicious beef-based meals dynamically fetched from an API.
 
 ## 🌍 Live Page: [Beef Menu](https://just-food5.vercel.app/menu/Beef)
 
